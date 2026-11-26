@@ -8,6 +8,8 @@ title: "AI Marking National Exams (Shortening Results Release to Students)"
 In the news:
 [https://www.rnz.co.nz/news/national/557671/artificial-intelligence-exam-marking-on-the-way-for-year-10-writing-tests](https://www.rnz.co.nz/news/national/557671/artificial-intelligence-exam-marking-on-the-way-for-year-10-writing-tests)
 
+The diagrams use generic system labels. **App A** is the exam platform, **App B** is the results database, and **App C** is the marking platform.
+
 ### Business Modeling
 
 ![image.webp](assessment-scoring-conceptual-erd.webp)
@@ -16,7 +18,7 @@ In the news:
 
 ### High level options analysis
 
-![image.webp](marking-state-comparison-current-vs-ats-vs-rma.webp)
+![Comparison of four marking workflows](marking-state-comparison.webp)
 
 ![image.webp](scenario-b-may-2025-roadmap.webp)
 
